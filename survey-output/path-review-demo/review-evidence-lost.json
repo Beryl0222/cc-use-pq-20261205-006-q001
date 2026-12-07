@@ -1,0 +1,842 @@
+{
+  "capture": "ridge-chorus-path-review",
+  "source": "1df54c7f56e139a25a591f7cd70c21317728ca48e65c2f01e7f15ff073ea51e4",
+  "rate": 4000,
+  "speed": 343,
+  "clues": {
+    "id": "ridge-clues-x72",
+    "reachable": [
+      "foot-zone"
+    ],
+    "reflectors": [
+      {
+        "id": "ridge-line",
+        "kind": "ridge"
+      }
+    ]
+  },
+  "scopeEvent": null,
+  "events": [
+    {
+      "eventId": "call-slope-n-2496",
+      "groupStart": 2496,
+      "groupEnd": 2944,
+      "belowQuorum": true,
+      "stations": [
+        {
+          "station": "direct-d",
+          "detectionId": null,
+          "segment": null,
+          "peakTime": null,
+          "peakEnergy": null,
+          "coverage": null,
+          "adoptedTime": null,
+          "timeStatus": "unconfirmed-gap",
+          "reason": "该站在此到达簇没有检测记录；早段 2320–2760 缺测，不能用其他设备的到达补出",
+          "gaps": [
+            {
+              "start": 2320,
+              "end": 2760,
+              "missing": 440
+            }
+          ]
+        },
+        {
+          "station": "gap-c",
+          "detectionId": null,
+          "segment": null,
+          "peakTime": null,
+          "peakEnergy": null,
+          "coverage": null,
+          "adoptedTime": null,
+          "timeStatus": "unconfirmed-gap",
+          "reason": "该站在此到达簇没有检测记录；早段 2420–2760 缺测，不能用其他设备的到达补出",
+          "gaps": [
+            {
+              "start": 2420,
+              "end": 2760,
+              "missing": 340
+            }
+          ]
+        },
+        {
+          "station": "slope-n",
+          "detectionId": "slope-n-2496",
+          "segment": {
+            "start": 2496,
+            "end": 2944
+          },
+          "peakTime": 2688,
+          "peakEnergy": 0.0039724004358336435,
+          "coverage": 1,
+          "adoptedTime": 2688,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "slope-s",
+          "detectionId": "slope-s-2496",
+          "segment": {
+            "start": 2496,
+            "end": 2944
+          },
+          "peakTime": 2688,
+          "peakEnergy": 0.003933505022760946,
+          "coverage": 1,
+          "adoptedTime": 2688,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "slope-n/slope-s",
+          "left": "slope-n",
+          "right": "slope-s",
+          "status": "measured",
+          "window": {
+            "start": 2245,
+            "length": 950
+          },
+          "maximumLag": 188,
+          "peaks": [
+            {
+              "lag": 0.0036799379773264423,
+              "score": 0.9995502845802896,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -6.075217899488203,
+              "score": 0.7915655555076865,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 6.075764291185661,
+              "score": 0.7871807464426803,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            },
+            {
+              "lag": 12.224957699685834,
+              "score": 0.37901451056067564,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 3
+            }
+          ],
+          "adoptedLag": 0.0036799379773264423,
+          "ambiguity": 0.7919216949050885,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": true
+        }
+      ],
+      "evidenceGaps": [
+        {
+          "station": "direct-d",
+          "segment": {
+            "start": 2320,
+            "end": 2760
+          },
+          "kind": "null-interval",
+          "missingSamples": 440,
+          "coverage": 0.5416666666666666,
+          "reason": "公共采样 2320–2760 为缺失（null），该段到达无法确认"
+        },
+        {
+          "station": "gap-c",
+          "segment": {
+            "start": 2420,
+            "end": 2760
+          },
+          "kind": "null-interval",
+          "missingSamples": 340,
+          "coverage": 0.6458333333333334,
+          "reason": "公共采样 2420–2760 为缺失（null），该段到达无法确认"
+        }
+      ],
+      "interpretations": [
+        {
+          "id": "call-slope-n-2496:primary",
+          "title": "每对设备最高分相关峰的默认直达解释",
+          "model": "direct",
+          "eventId": "call-slope-n-2496",
+          "adoption": [
+            {
+              "pair": "slope-n/slope-s",
+              "lag": 0.0036799379773264423,
+              "score": 0.9995502845802896,
+              "choice": "review-measurement"
+            }
+          ],
+          "position": {
+            "usedPairs": 1,
+            "rejectedPairs": 0,
+            "geometry": 0,
+            "best": null,
+            "alternatives": [],
+            "confidence": null,
+            "evaluated": 0,
+            "evidence": [],
+            "status": "insufficient",
+            "reason": "可使用的成对时差不足"
+          },
+          "zoneLinks": [],
+          "reachable": null,
+          "role": "unresolved",
+          "notes": []
+        },
+        {
+          "id": "call-slope-n-2496:reflected:ridge-line",
+          "title": "把强晚到峰解释为边界 ridge-line 的反射路径",
+          "model": "reflected",
+          "eventId": "call-slope-n-2496",
+          "reflectorId": "ridge-line",
+          "adoption": [
+            {
+              "pair": "slope-n/slope-s",
+              "lag": 0.0036799379773264423,
+              "score": 0.9995502845802896,
+              "choice": "review-measurement"
+            }
+          ],
+          "position": {
+            "usedPairs": 1,
+            "rejectedPairs": 0,
+            "geometry": 0,
+            "best": null,
+            "alternatives": [],
+            "confidence": null,
+            "evaluated": 0,
+            "evidence": [],
+            "status": "insufficient",
+            "reason": "可使用的成对时差不足"
+          },
+          "zoneLinks": [],
+          "reachable": null,
+          "role": "clue-reflected",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "eventId": "call-slope-n-3136",
+      "groupStart": 3136,
+      "groupEnd": 3776,
+      "belowQuorum": false,
+      "stations": [
+        {
+          "station": "direct-d",
+          "detectionId": null,
+          "segment": null,
+          "peakTime": null,
+          "peakEnergy": null,
+          "coverage": null,
+          "adoptedTime": null,
+          "timeStatus": "absent",
+          "reason": "该站在此到达簇时间窗内没有检测记录",
+          "gaps": []
+        },
+        {
+          "station": "gap-c",
+          "detectionId": "gap-c-3264",
+          "segment": {
+            "start": 3264,
+            "end": 3776
+          },
+          "peakTime": 3520,
+          "peakEnergy": 0.08608514656889629,
+          "coverage": 1,
+          "adoptedTime": 3520,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "slope-n",
+          "detectionId": "slope-n-3136",
+          "segment": {
+            "start": 3136,
+            "end": 3584
+          },
+          "peakTime": 3392,
+          "peakEnergy": 0.10801624724669166,
+          "coverage": 1,
+          "adoptedTime": 3392,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "slope-s",
+          "detectionId": "slope-s-3136",
+          "segment": {
+            "start": 3136,
+            "end": 3584
+          },
+          "peakTime": 3392,
+          "peakEnergy": 0.10799008232063412,
+          "coverage": 1,
+          "adoptedTime": 3392,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "gap-c/slope-n",
+          "left": "gap-c",
+          "right": "slope-n",
+          "status": "measured",
+          "window": {
+            "start": 2880,
+            "length": 1152
+          },
+          "maximumLag": 286,
+          "peaks": [
+            {
+              "lag": -166.9980850393685,
+              "score": 0.9999771061706092,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -160.92295105432473,
+              "score": 0.7947952648004416,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -173.07462965156503,
+              "score": 0.7766500668972242,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            },
+            {
+              "lag": -154.77151655072353,
+              "score": 0.38106902378325846,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 3
+            }
+          ],
+          "adoptedLag": -166.9980850393685,
+          "ambiguity": 0.7948134611242181,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "gap-c/slope-s",
+          "left": "gap-c",
+          "right": "slope-s",
+          "status": "measured",
+          "window": {
+            "start": 2902,
+            "length": 1108
+          },
+          "maximumLag": 171,
+          "peaks": [
+            {
+              "lag": -166.99805292013423,
+              "score": 0.9999770478332883,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -160.9228307545256,
+              "score": 0.7951244075388482,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -154.77022069545595,
+              "score": 0.38208975018665237,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            },
+            {
+              "lag": -148.21071504588372,
+              "score": 0.10645971665974463,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 3
+            }
+          ],
+          "adoptedLag": -166.99805292013423,
+          "ambiguity": 0.7951426577856893,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "slope-n/slope-s",
+          "left": "slope-n",
+          "right": "slope-s",
+          "status": "measured",
+          "window": {
+            "start": 2885,
+            "length": 950
+          },
+          "maximumLag": 188,
+          "peaks": [
+            {
+              "lag": -0.00034449824461451093,
+              "score": 0.9999823770886377,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -6.078585885500459,
+              "score": 0.7864080121199029,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 6.079459394600331,
+              "score": 0.7850832749824659,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            },
+            {
+              "lag": 12.23743424087043,
+              "score": 0.3715581668512345,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 3
+            }
+          ],
+          "adoptedLag": -0.00034449824461451093,
+          "ambiguity": 0.7864218711628317,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        }
+      ],
+      "evidenceGaps": [],
+      "interpretations": [
+        {
+          "id": "call-slope-n-3136:primary",
+          "title": "每对设备最高分相关峰的默认直达解释",
+          "model": "direct",
+          "eventId": "call-slope-n-3136",
+          "adoption": [
+            {
+              "pair": "gap-c/slope-n",
+              "lag": -166.9980850393685,
+              "score": 0.9999771061706092,
+              "choice": "primary"
+            },
+            {
+              "pair": "gap-c/slope-s",
+              "lag": -166.99805292013423,
+              "score": 0.9999770478332883,
+              "choice": "primary"
+            },
+            {
+              "pair": "slope-n/slope-s",
+              "lag": -0.00034449824461451093,
+              "score": 0.9999823770886377,
+              "choice": "primary"
+            }
+          ],
+          "position": {
+            "usedPairs": 3,
+            "rejectedPairs": 0,
+            "geometry": 0.5318559556786704,
+            "best": {
+              "x": 140,
+              "y": 24,
+              "loss": 0.0000024414719691141505,
+              "rms": 0.0022097384320838294,
+              "maximum": 0.0027157257117664813,
+              "mass": 1
+            },
+            "alternatives": [
+              {
+                "x": 58,
+                "y": 24,
+                "loss": 0.015451955025653177,
+                "rms": 0.175795079713018,
+                "maximum": 0.21567217442597553,
+                "mass": 1
+              },
+              {
+                "x": 149,
+                "y": 24,
+                "loss": 0.019725161477732636,
+                "rms": 0.1986210536561149,
+                "maximum": 0.2436739008307427,
+                "mass": 1
+              },
+              {
+                "x": 131,
+                "y": 24,
+                "loss": 0.024418565169025706,
+                "rms": 0.2209912449352947,
+                "maximum": 0.2711165053907507,
+                "mass": 1
+              },
+              {
+                "x": 122,
+                "y": 24,
+                "loss": 0.11314469784387986,
+                "rms": 0.47569884978603816,
+                "maximum": 0.583578593509742,
+                "mass": 1
+              }
+            ],
+            "confidence": {
+              "center": {
+                "x": 140.00833679038212,
+                "y": 24
+              },
+              "covariance": [
+                23.698311149018103,
+                0,
+                0.08333333333333333
+              ],
+              "radius": 8.707106781186548,
+              "effectiveCells": 16.994409058330238
+            },
+            "evaluated": 7701,
+            "evidence": [
+              {
+                "left": "gap-c",
+                "right": "slope-n",
+                "observed": -166.9980850393685,
+                "expected": -166.9953693136567,
+                "error": -0.002715725711794903,
+                "weight": 0.5230999472903441
+              },
+              {
+                "left": "gap-c",
+                "right": "slope-s",
+                "observed": -166.99805292013423,
+                "expected": -166.9953693136567,
+                "error": -0.0026836064775181967,
+                "weight": 0.5229024033099794
+              },
+              {
+                "left": "slope-n",
+                "right": "slope-s",
+                "observed": -0.00034449824461451093,
+                "expected": 0,
+                "error": -0.00034449824461451093,
+                "weight": 0.528137569816696
+              }
+            ],
+            "status": "ambiguous",
+            "reason": "不同片区存在相近的残差"
+          },
+          "zoneLinks": [
+            {
+              "zone": "foot-zone",
+              "relation": "outside"
+            }
+          ],
+          "reachable": false,
+          "role": "naive-primary",
+          "notes": []
+        },
+        {
+          "id": "call-slope-n-3136:reflected:ridge-line",
+          "title": "把强晚到峰解释为边界 ridge-line 的反射路径",
+          "model": "reflected",
+          "eventId": "call-slope-n-3136",
+          "reflectorId": "ridge-line",
+          "adoption": [
+            {
+              "pair": "gap-c/slope-n",
+              "lag": -166.9980850393685,
+              "score": 0.9999771061706092,
+              "choice": "primary"
+            },
+            {
+              "pair": "gap-c/slope-s",
+              "lag": -166.99805292013423,
+              "score": 0.9999770478332883,
+              "choice": "primary"
+            },
+            {
+              "pair": "slope-n/slope-s",
+              "lag": -0.00034449824461451093,
+              "score": 0.9999823770886377,
+              "choice": "primary"
+            }
+          ],
+          "position": {
+            "usedPairs": 3,
+            "rejectedPairs": 0,
+            "geometry": 0.5318559556786704,
+            "best": {
+              "x": 4,
+              "y": 24,
+              "loss": 0.0000024414719691141505,
+              "rms": 0.0022097384320838294,
+              "maximum": 0.0027157257117664813,
+              "mass": 1
+            },
+            "alternatives": [
+              {
+                "x": 13,
+                "y": 24,
+                "loss": 0.024418565169025706,
+                "rms": 0.2209912449352947,
+                "maximum": 0.2711165053907507,
+                "mass": 1
+              },
+              {
+                "x": 79,
+                "y": 24,
+                "loss": 0.031112533535514637,
+                "rms": 0.24944952810344076,
+                "maximum": 0.30602765820918876,
+                "mass": 1
+              },
+              {
+                "x": 22,
+                "y": 24,
+                "loss": 0.11314469784387986,
+                "rms": 0.47569884978603816,
+                "maximum": 0.583578593509742,
+                "mass": 1
+              },
+              {
+                "x": 31,
+                "y": 24,
+                "loss": 0.29411251147550915,
+                "rms": 0.7669582928367216,
+                "maximum": 0.9408805338715638,
+                "mass": 1
+              }
+            ],
+            "confidence": {
+              "center": {
+                "x": 5.949028075764346,
+                "y": 24.000000000000004
+              },
+              "covariance": [
+                13.94048408165043,
+                -4.932153986837094e-31,
+                0.08333333333333333
+              ],
+              "radius": 8.707106781186548,
+              "effectiveCells": 12.995926337875476
+            },
+            "evaluated": 7701,
+            "evidence": [
+              {
+                "left": "gap-c",
+                "right": "slope-n",
+                "observed": -166.9980850393685,
+                "expected": -166.99536931365688,
+                "error": -0.0027157257116243727,
+                "weight": 0.5230999472903441
+              },
+              {
+                "left": "gap-c",
+                "right": "slope-s",
+                "observed": -166.99805292013423,
+                "expected": -166.99536931365688,
+                "error": -0.0026836064773476664,
+                "weight": 0.5229024033099794
+              },
+              {
+                "left": "slope-n",
+                "right": "slope-s",
+                "observed": -0.00034449824461451093,
+                "expected": 0,
+                "error": -0.00034449824461451093,
+                "weight": 0.528137569816696
+              }
+            ],
+            "status": "ambiguous",
+            "reason": "不同片区存在相近的残差"
+          },
+          "zoneLinks": [
+            {
+              "zone": "foot-zone",
+              "relation": "inside"
+            }
+          ],
+          "reachable": true,
+          "role": "clue-reflected",
+          "reflectorCheck": {
+            "reflector": "ridge-line",
+            "rms": 0.0022097384320838294,
+            "maxAbsError": 0.0027157257116243727,
+            "specularStations": 3,
+            "totalStations": 3,
+            "specularAll": true
+          },
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-01",
+      "label": "每对设备最高分相关峰的默认直达解释",
+      "eventId": "call-slope-n-3136",
+      "model": "direct",
+      "x": 140,
+      "y": 24,
+      "status": "ambiguous",
+      "rms": 0.0022097384320838294,
+      "reachable": false,
+      "zones": [
+        "foot-zone:outside"
+      ],
+      "evidenceRole": "naive-primary",
+      "supportingPairs": [
+        "gap-c/slope-n",
+        "gap-c/slope-s",
+        "slope-n/slope-s"
+      ],
+      "stationTimes": [
+        {
+          "station": "gap-c",
+          "time": 3520
+        },
+        {
+          "station": "slope-n",
+          "time": 3392
+        },
+        {
+          "station": "slope-s",
+          "time": 3392
+        }
+      ],
+      "disputedPairs": [],
+      "gaps": []
+    },
+    {
+      "id": "region-02",
+      "label": "把强晚到峰解释为边界 ridge-line 的反射路径",
+      "eventId": "call-slope-n-3136",
+      "model": "reflected",
+      "reflectorId": "ridge-line",
+      "x": 4,
+      "y": 24,
+      "status": "ambiguous",
+      "rms": 0.0022097384320838294,
+      "reachable": true,
+      "zones": [
+        "foot-zone:inside"
+      ],
+      "evidenceRole": "clue-reflected",
+      "supportingPairs": [
+        "gap-c/slope-n",
+        "gap-c/slope-s",
+        "slope-n/slope-s"
+      ],
+      "stationTimes": [
+        {
+          "station": "gap-c",
+          "time": 3520
+        },
+        {
+          "station": "slope-n",
+          "time": 3392
+        },
+        {
+          "station": "slope-s",
+          "time": 3392
+        }
+      ],
+      "disputedPairs": [],
+      "gaps": []
+    }
+  ],
+  "disputedPairs": [
+    {
+      "pair": "slope-n/slope-s",
+      "reason": "同一设备对在不同到达簇各有主峰：事件 call-slope-n-2496 采用 lag=0.0（slope-n峰@2688，slope-s峰@2688，簇 2496–2944）；事件 call-slope-n-3136 采用 lag=-0.0（slope-n峰@3392，slope-s峰@3392，簇 3136–3776）。到达簇时间跨度约 1280 采样，早峰不能自动等同于直达声。",
+      "readings": [
+        {
+          "eventId": "call-slope-n-2496",
+          "adoptedLag": 0.0036799379773264423,
+          "primaryScore": 0.9995502845802896,
+          "clusterStart": 2496,
+          "clusterEnd": 2944,
+          "stationPeaks": {
+            "slope-n": 2688,
+            "slope-s": 2688
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-slope-n-3136",
+          "adoptedLag": -0.00034449824461451093,
+          "primaryScore": 0.9999823770886377,
+          "clusterStart": 3136,
+          "clusterEnd": 3776,
+          "stationPeaks": {
+            "slope-n": 3392,
+            "slope-s": 3392
+          },
+          "pairDisputed": false
+        }
+      ]
+    }
+  ],
+  "evidenceGaps": [
+    {
+      "station": "direct-d",
+      "segment": {
+        "start": 2320,
+        "end": 2760
+      },
+      "kind": "null-interval",
+      "missingSamples": 440,
+      "coverage": 0.5416666666666666,
+      "reason": "公共采样 2320–2760 为缺失（null），该段到达无法确认"
+    },
+    {
+      "station": "gap-c",
+      "segment": {
+        "start": 2420,
+        "end": 2760
+      },
+      "kind": "null-interval",
+      "missingSamples": 340,
+      "coverage": 0.6458333333333334,
+      "reason": "公共采样 2420–2760 为缺失（null），该段到达无法确认"
+    }
+  ],
+  "verdict": "needs-review",
+  "verdictReasons": [
+    "没有任何直达解释同时满足站数、成对数量、残差门与可达片区约束，原先可信的片区不能凭当前资料维持。",
+    "事件 call-slope-n-2496 只有 2 台设备形成到达簇，低于 quorum；弱早峰缺少充分的独立设备证据。",
+    "证据不足：direct-d 在 2320–2760 采样段公共采样 2320–2760 为缺失（null），该段到达无法确认。",
+    "证据不足：gap-c 在 2420–2760 采样段公共采样 2420–2760 为缺失（null），该段到达无法确认。",
+    "默认主峰解释 call-slope-n-3136 的 3 对时差给出 ambiguous 片区 (140.0, 24.0)，位于可达片区之外或未获直达质量门支持。",
+    "边界 ridge-line 的反射条件解释给出 (4.0, 24.0)（可达判定：区内，镜面闭合：是），它依赖路径线索，不能单独作为实测结论。",
+    "跨山脊强回声片区与山脚弱早到片区都仍能解释部分当前资料，按规则保持待核（needs-review）。"
+  ],
+  "policy": [
+    "路径线索（可达片区、可能反射边界）只约束到达解释的可行范围，不生成、不修改任何实测时差或各站时间。",
+    "一对设备最早的峰不一定是两站直达声；某站早段缺测时只保留缺口与未确认原因，不能仅凭另一站听到就补出早峰。",
+    "较弱峰在具备充分独立设备证据（达到 quorum 站数与 minimumPairs 对）时，可用同一套均匀声速 TDOA 网格解释重新判断片区。",
+    "两个片区都能解释当前资料时保持 needs-review（待核）；区域外的强解保留为排查证据，不直接丢弃。"
+  ]
+}

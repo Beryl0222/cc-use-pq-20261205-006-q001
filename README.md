@@ -2,7 +2,7 @@
 
 把多点离线录音转成能查证的晨鸣候选。设备采集的声音可能迟到、缺测或受回声干扰。工作台保留可信定位、站数不足、几何不良、时差冲突、多个可能片区及禁止搜索区域之间的区别。仓库样本仅含虚构设备和合成声波。
 
-需要 Node.js 22，首次准备运行 `npm ci --ignore-scripts`。构建运行 `npm run build`，测试运行 `npm test`，端到端合成验收运行 `npm run acceptance`。
+需要 Node.js 22，首次准备运行 `npm ci --ignore-scripts`。构建运行 `npm run build`，测试运行 `npm test`，端到端合成验收运行 `npm run acceptance`，路径线索复核的可复跑声学样例演示运行 `npm run demo:paths`（产物写入 `survey-output/path-review-demo/`）。
 
 ## 采集文件
 
@@ -17,7 +17,22 @@
 3. `calibrate` 根据已知位置的参考声给出固定时钟偏移建议。参考条目使用 `id`、`position`、`start`、`length`、`use`。拟合和核查使用互不重叠的窗口，命令仅给出建议；应用前应保留上一采集。 `check-beacons` 在核查参考点上回读位置误差。
 4. `review` 用互不重叠的时间区间标注核对漏检、待核和错误片区，`compare` 用原采集比较配置。标注为 `id`、`start`、`end`，可含 `position`。 `dropout` 固定现有候选的设备组、剔除部分测量后复查脆弱性。
 5. `save`、`read`、`list` 管理带摘要的报告。相同名称重复保存只接受相同内容，参数变化请另用名称。 `check-pairs` 从原采集复算一个候选的配对。 `compare-reports` 比较同一采集的两份分析。 `regions` 和 `csv` 输出便于归档的片区和表格。
+6. `paths` 校验路径线索文件（可达片区多边形与可能反射边界线段，可绑定采集 id/摘要）；`adjudicate` 把同一采集的候选事件整理成到达台账并按线索核定片区，输出真正采用的各站时间、争议配对、缺测段与裁定（`credible` / `needs-review` / `unconstrained`）。
 
-执行 `node dist/src/cli.js --help` 查看所有参数。 `npm run acceptance` 会在临时目录生成输入并由实际 CLI 完成检测、查询、保存、重开及错误校验。
+执行 `node dist/src/cli.js --help` 查看所有参数。 `npm run acceptance` 会在临时目录生成输入并由实际 CLI 完成检测、查询、保存、重开及错误校验。 `npm run demo:paths` 用项目内确定性合成样例复跑“两站强晚到、一站早段缺测、另一站仍有直达支持”的完整复核链，并演示移动反射边界、移去最后独立早到证据后可信片区何时转为待核，以及无路径线索的历史采集如何按原方式处理。
+
+## 路径线索与片区核定
+
+山脚阵列可能同时收到弱直达与更响的回声；每对设备默认只取得分最高的相关峰，响亮回声峰一旦被采用，TDOA 反演可能把声源推到山脊另一侧。路径线索用于让复核员核定“哪些时差仍能支持声源”，但它**只约束解释的可行范围，不是实测声音**：线索文件不参与互相关、不生成时差，也不能替代任何一站的样本。
+
+线索文件为 UTF-8 JSON，顶层 `id`，可选 `capture`（须与采集 `id` 一致）、`source`（须与 `inspect` 的 `source` 摘要一致）、`updated`、`note`；`reachable` 是 0–32 个 `{id,polygon:[{x,y}…],basis?}` 可达片区（多边形至少 3 点、面积非零、顶点按边界顺序）；`reflectors` 是 0–32 条 `{id,kind,a:{x,y},b:{x,y},face?,note?}` 可能反射边界（如山脊线，端点不得重合）。至少提供一类线索。
+
+`adjudicate --data … --profile … [--paths clues.json] [--event ID]` 的处理与纪律：
+
+- 每个候选事件输出 `stations`：关联检测实际采用的公共采样峰时间（`adoptedTime`）、峰能量与覆盖；未入簇但在审计窗内有 null 区间的设备标为 `unconfirmed-gap`，并给出精确缺测段与“不能用其他设备到达补峰”的原因。
+- `pairs` 保留每对的全部候选峰（主峰与次峰的 lag/score/coverage）、采用 lag 与争议判定；同一对设备在不同到达簇各有主峰时，在顶层 `disputedPairs` 中列出两个事件、各站峰时间与簇跨度。相关峰的近邻旁瓣不会被误报为争议。
+- 解释分三类并用同一套均匀声速网格反演：默认主峰的 `direct` 解释（复用 `analyze` 的 `position`）；对默认直达未能认证可达片区的事件，逐条反射边界跑 `reflected` 模型（镜像法+线段折点，报告镜面点是否落在线段内/是否同侧闭合与残差）；满足站数、成对数量、残差门且最佳点落在可达片区内的直达解释标为 `certified-direct`。
+- 裁定规则：无线索为 `unconstrained`，完全沿用历史 `analyze` 单峰流程；有线索且存在独立设备证据充分的认证直达片区时为 `credible`，强晚到簇若能被所给边界的反射模型带回同一可达片区则记录为回声收敛，跨山脊解保留为镜像排查项；没有认证直达、或两个不同可达片区都有合格直达解释时为 `needs-review`（待核），所有候选片区、争议配对与缺测段一并保留。线索条件下的反射解释只作佐证，不能单独把片区升级为可信。
+- 库入口 `reviewPaths(timeline, analysis, clues, {eventId?})` 与 `solveWithPeakChoice(...)` 供测试和复跑脚本调用；`tests/path-fixture.ts` 是可复跑声学样例的唯一来源，`tests/path-review.test.ts` 固定上述转换，`tests/path-demo.ts` 是带断言的演示脚本。
 
 局部反演使用均匀声速、离散二维搜索和固定偏移假设。位置半径来自当前配置下的相近解范围；它不是现场统计置信率。允许区域外的强解用作排查证据。鸣叫相邻合并是复核视图，不能用它计算真实个体数量。

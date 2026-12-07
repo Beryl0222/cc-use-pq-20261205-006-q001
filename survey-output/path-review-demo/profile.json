@@ -1,0 +1,1 @@
+{"frame":256,"hop":64,"low":390,"high":1450,"quorum":3,"minCoverage":0.75,"energyRatio":5,"absoluteFloor":0.00018,"mergeGap":128,"minimumFrames":2,"speed":343,"minimumPairs":3,"maximumResidual":3.5,"ambiguityLoss":0.32,"separation":9,"episodeGap":500,"search":{"west":0,"east":28,"south":0,"north":26,"step":1,"closures":[]}}

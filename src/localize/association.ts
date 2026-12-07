@@ -64,8 +64,7 @@ export function associate(detections:Detection[], rate:number, stations: readonl
   return result;
 }
 
-export function groupDelays(timeline:Timeline,group:Group,profile:Profile):Delay[] {
-  if(group.detections.length<profile.quorum) return [];
+export function groupPairDelays(timeline:Timeline,group:Group,profile:Profile):Delay[] {
   const results:Delay[]=[];
   const rate=timeline.capture.rate;
   for(let i=0;i<group.detections.length;i++) {
@@ -83,6 +82,11 @@ export function groupDelays(timeline:Timeline,group:Group,profile:Profile):Delay
     }
   }
   return results;
+}
+
+export function groupDelays(timeline:Timeline,group:Group,profile:Profile):Delay[] {
+  if(group.detections.length<profile.quorum) return [];
+  return groupPairDelays(timeline,group,profile);
 }
 
 export interface Loop {

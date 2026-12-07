@@ -1,0 +1,685 @@
+{
+  "capture": "ridge-chorus-path-review",
+  "source": "72162883a35e5ce15ad967bef93a14436aa8d4b5e73d12526e8449f1269a0d53",
+  "rate": 4000,
+  "length": 18000,
+  "profile": {
+    "frame": 256,
+    "hop": 64,
+    "low": 390,
+    "high": 1450,
+    "quorum": 3,
+    "minCoverage": 0.75,
+    "energyRatio": 5,
+    "absoluteFloor": 0.00018,
+    "mergeGap": 128,
+    "minimumFrames": 2,
+    "speed": 343,
+    "minimumPairs": 3,
+    "maximumResidual": 3.5,
+    "ambiguityLoss": 0.32,
+    "separation": 9,
+    "episodeGap": 2000,
+    "search": {
+      "west": 0,
+      "east": 150,
+      "south": 0,
+      "north": 50,
+      "step": 1,
+      "closures": []
+    }
+  },
+  "inventory": [
+    {
+      "id": "direct-d",
+      "region": "foot",
+      "known": 18000,
+      "total": 18000,
+      "duplicated": 0,
+      "clipped": 0,
+      "discarded": 0,
+      "gapCount": 0,
+      "longestGap": 0,
+      "sampleHash": "1b646364a2a5ed568d98994477dcb854096f6ef20750667d3ef2f047e817ad50"
+    },
+    {
+      "id": "gap-c",
+      "region": "foot",
+      "known": 17660,
+      "total": 18000,
+      "duplicated": 0,
+      "clipped": 0,
+      "discarded": 0,
+      "gapCount": 1,
+      "longestGap": 340,
+      "sampleHash": "91438aaccd474b1a09118ea5d958d566be7ff47f94064fea2e9e3783f0a73278"
+    },
+    {
+      "id": "slope-n",
+      "region": "slope",
+      "known": 18000,
+      "total": 18000,
+      "duplicated": 0,
+      "clipped": 0,
+      "discarded": 0,
+      "gapCount": 0,
+      "longestGap": 0,
+      "sampleHash": "992fc188a02552a457530dfc411ac1addb6e40b113e9e34e826345708afd2e93"
+    },
+    {
+      "id": "slope-s",
+      "region": "slope",
+      "known": 18000,
+      "total": 18000,
+      "duplicated": 0,
+      "clipped": 0,
+      "discarded": 0,
+      "gapCount": 0,
+      "longestGap": 0,
+      "sampleHash": "08fda9f11739c38d5690597746704a5b8b99f4f59ea82d08d7ff2f58a719ff85"
+    }
+  ],
+  "channels": [
+    {
+      "station": "direct-d",
+      "background": 2.578527648175715e-7,
+      "threshold": 0.00018,
+      "frames": 278,
+      "skipped": 0,
+      "strongFrames": 5,
+      "typicalConcentration": 0.5259745205693556,
+      "detections": [
+        {
+          "id": "direct-d-2304",
+          "station": "direct-d",
+          "start": 2304,
+          "end": 2816,
+          "peak": 2560,
+          "peakEnergy": 0.040642727322338014,
+          "centerHz": 691.3684099936942,
+          "coverage": 1,
+          "frames": 5
+        }
+      ]
+    },
+    {
+      "station": "gap-c",
+      "background": 2.647670400217782e-7,
+      "threshold": 0.00018,
+      "frames": 278,
+      "skipped": 8,
+      "strongFrames": 5,
+      "typicalConcentration": 0.5313807837372507,
+      "detections": [
+        {
+          "id": "gap-c-3264",
+          "station": "gap-c",
+          "start": 3264,
+          "end": 3776,
+          "peak": 3520,
+          "peakEnergy": 0.08608514656889629,
+          "centerHz": 691.6424369893913,
+          "coverage": 1,
+          "frames": 5
+        }
+      ]
+    },
+    {
+      "station": "slope-n",
+      "background": 2.580692104340432e-7,
+      "threshold": 0.00018,
+      "frames": 278,
+      "skipped": 0,
+      "strongFrames": 8,
+      "typicalConcentration": 0.5312111286580863,
+      "detections": [
+        {
+          "id": "slope-n-2496",
+          "station": "slope-n",
+          "start": 2496,
+          "end": 2944,
+          "peak": 2688,
+          "peakEnergy": 0.0039724004358336435,
+          "centerHz": 691.5277683320338,
+          "coverage": 1,
+          "frames": 4
+        },
+        {
+          "id": "slope-n-3136",
+          "station": "slope-n",
+          "start": 3136,
+          "end": 3584,
+          "peak": 3392,
+          "peakEnergy": 0.10801624724669166,
+          "centerHz": 691.5480124693146,
+          "coverage": 1,
+          "frames": 4
+        }
+      ]
+    },
+    {
+      "station": "slope-s",
+      "background": 2.669670696217815e-7,
+      "threshold": 0.00018,
+      "frames": 278,
+      "skipped": 0,
+      "strongFrames": 8,
+      "typicalConcentration": 0.5409816702513301,
+      "detections": [
+        {
+          "id": "slope-s-2496",
+          "station": "slope-s",
+          "start": 2496,
+          "end": 2944,
+          "peak": 2688,
+          "peakEnergy": 0.003933505022760946,
+          "centerHz": 691.3212532645714,
+          "coverage": 1,
+          "frames": 4
+        },
+        {
+          "id": "slope-s-3136",
+          "station": "slope-s",
+          "start": 3136,
+          "end": 3584,
+          "peak": 3392,
+          "peakEnergy": 0.10799008232063412,
+          "centerHz": 691.5923773280053,
+          "coverage": 1,
+          "frames": 4
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "call-direct-d-2304",
+      "group": {
+        "id": "call-direct-d-2304",
+        "start": 2304,
+        "end": 2944,
+        "peak": 2688,
+        "detections": [
+          {
+            "id": "direct-d-2304",
+            "station": "direct-d",
+            "start": 2304,
+            "end": 2816,
+            "peak": 2560,
+            "peakEnergy": 0.040642727322338014,
+            "centerHz": 691.3684099936942,
+            "coverage": 1,
+            "frames": 5
+          },
+          {
+            "id": "slope-n-2496",
+            "station": "slope-n",
+            "start": 2496,
+            "end": 2944,
+            "peak": 2688,
+            "peakEnergy": 0.0039724004358336435,
+            "centerHz": 691.5277683320338,
+            "coverage": 1,
+            "frames": 4
+          },
+          {
+            "id": "slope-s-2496",
+            "station": "slope-s",
+            "start": 2496,
+            "end": 2944,
+            "peak": 2688,
+            "peakEnergy": 0.003933505022760946,
+            "centerHz": 691.3212532645714,
+            "coverage": 1,
+            "frames": 4
+          }
+        ],
+        "unused": 0
+      },
+      "position": {
+        "usedPairs": 3,
+        "rejectedPairs": 0,
+        "geometry": 0.6546965741382066,
+        "best": {
+          "x": 8,
+          "y": 24,
+          "loss": 0.030294166446803317,
+          "rms": 0.2461469741711375,
+          "maximum": 0.3027026730721616,
+          "mass": 1
+        },
+        "alternatives": [],
+        "confidence": {
+          "center": {
+            "x": 8.398195896585953,
+            "y": 23.999999999999996
+          },
+          "covariance": [
+            0.3229692578613958,
+            7.358465811666301e-30,
+            0.08333333333333333
+          ],
+          "radius": 1.7071067811865475,
+          "effectiveCells": 1.9203878226813627
+        },
+        "evaluated": 7701,
+        "evidence": [
+          {
+            "left": "direct-d",
+            "right": "slope-n",
+            "observed": 168.9975661802649,
+            "expected": 169.3002688533371,
+            "error": -0.30270267307219,
+            "weight": 0.5225008217878916
+          },
+          {
+            "left": "direct-d",
+            "right": "slope-s",
+            "observed": 168.99970537565713,
+            "expected": 169.3002688533371,
+            "error": -0.30056347767995817,
+            "weight": 0.5230062286925292
+          },
+          {
+            "left": "slope-n",
+            "right": "slope-s",
+            "observed": 0.0036799379773264423,
+            "expected": 0,
+            "error": 0.0036799379773264423,
+            "weight": 0.5246109512756777
+          }
+        ],
+        "status": "located",
+        "reason": "成对时差及可辨性满足复核要求"
+      },
+      "delays": [
+        {
+          "left": "direct-d",
+          "right": "slope-n",
+          "maximumLag": 190,
+          "window": {
+            "start": 2051,
+            "length": 1146
+          },
+          "primary": {
+            "lag": 168.9975661802649,
+            "coverage": 1,
+            "score": 0.9997373122048087
+          },
+          "alternatives": [
+            {
+              "lag": 162.91930752579896,
+              "coverage": 1,
+              "score": 0.795394150694862
+            },
+            {
+              "lag": 175.07928506855103,
+              "coverage": 1,
+              "score": 0.7808675465444288
+            },
+            {
+              "lag": 156.7618196300139,
+              "coverage": 1,
+              "score": 0.3831472244649086
+            }
+          ],
+          "ambiguity": 0.7956031459311139,
+          "weight": 0.5225008217878916,
+          "status": "measured"
+        },
+        {
+          "left": "direct-d",
+          "right": "slope-s",
+          "maximumLag": 282,
+          "window": {
+            "start": 2048,
+            "length": 1152
+          },
+          "primary": {
+            "lag": 168.99970537565713,
+            "coverage": 1,
+            "score": 0.9997436926204069
+          },
+          "alternatives": [
+            {
+              "lag": 162.9223898692058,
+              "coverage": 1,
+              "score": 0.7945624398797962
+            },
+            {
+              "lag": 175.07948437325967,
+              "coverage": 1,
+              "score": 0.7761472563535331
+            },
+            {
+              "lag": 156.74869605153611,
+              "coverage": 1,
+              "score": 0.3797181439972442
+            }
+          ],
+          "ambiguity": 0.794766144307633,
+          "weight": 0.5230062286925292,
+          "status": "measured"
+        },
+        {
+          "left": "slope-n",
+          "right": "slope-s",
+          "maximumLag": 188,
+          "window": {
+            "start": 2245,
+            "length": 950
+          },
+          "primary": {
+            "lag": 0.0036799379773264423,
+            "coverage": 1,
+            "score": 0.9995502845802896
+          },
+          "alternatives": [
+            {
+              "lag": -6.075217899488203,
+              "coverage": 1,
+              "score": 0.7915655555076865
+            },
+            {
+              "lag": 6.075764291185661,
+              "coverage": 1,
+              "score": 0.7871807464426803
+            },
+            {
+              "lag": 12.224957699685834,
+              "coverage": 1,
+              "score": 0.37901451056067564
+            }
+          ],
+          "ambiguity": 0.7919216949050885,
+          "weight": 0.5246109512756777,
+          "status": "measured"
+        }
+      ],
+      "loops": [
+        {
+          "vertices": [
+            "direct-d",
+            "slope-n",
+            "slope-s"
+          ],
+          "residual": 0.0015407425850924028,
+          "combinedWeight": 0.5225008217878916
+        }
+      ]
+    },
+    {
+      "id": "call-slope-n-3136",
+      "group": {
+        "id": "call-slope-n-3136",
+        "start": 3136,
+        "end": 3776,
+        "peak": 3392,
+        "detections": [
+          {
+            "id": "gap-c-3264",
+            "station": "gap-c",
+            "start": 3264,
+            "end": 3776,
+            "peak": 3520,
+            "peakEnergy": 0.08608514656889629,
+            "centerHz": 691.6424369893913,
+            "coverage": 1,
+            "frames": 5
+          },
+          {
+            "id": "slope-n-3136",
+            "station": "slope-n",
+            "start": 3136,
+            "end": 3584,
+            "peak": 3392,
+            "peakEnergy": 0.10801624724669166,
+            "centerHz": 691.5480124693146,
+            "coverage": 1,
+            "frames": 4
+          },
+          {
+            "id": "slope-s-3136",
+            "station": "slope-s",
+            "start": 3136,
+            "end": 3584,
+            "peak": 3392,
+            "peakEnergy": 0.10799008232063412,
+            "centerHz": 691.5923773280053,
+            "coverage": 1,
+            "frames": 4
+          }
+        ],
+        "unused": 0
+      },
+      "position": {
+        "usedPairs": 3,
+        "rejectedPairs": 0,
+        "geometry": 0.5318559556786704,
+        "best": {
+          "x": 140,
+          "y": 24,
+          "loss": 0.0000024414719691141505,
+          "rms": 0.0022097384320838294,
+          "maximum": 0.0027157257117664813,
+          "mass": 1
+        },
+        "alternatives": [
+          {
+            "x": 58,
+            "y": 24,
+            "loss": 0.015451955025653177,
+            "rms": 0.175795079713018,
+            "maximum": 0.21567217442597553,
+            "mass": 1
+          },
+          {
+            "x": 149,
+            "y": 24,
+            "loss": 0.019725161477732636,
+            "rms": 0.1986210536561149,
+            "maximum": 0.2436739008307427,
+            "mass": 1
+          },
+          {
+            "x": 131,
+            "y": 24,
+            "loss": 0.024418565169025706,
+            "rms": 0.2209912449352947,
+            "maximum": 0.2711165053907507,
+            "mass": 1
+          },
+          {
+            "x": 122,
+            "y": 24,
+            "loss": 0.11314469784387986,
+            "rms": 0.47569884978603816,
+            "maximum": 0.583578593509742,
+            "mass": 1
+          }
+        ],
+        "confidence": {
+          "center": {
+            "x": 140.00833679038212,
+            "y": 24
+          },
+          "covariance": [
+            23.698311149018103,
+            0,
+            0.08333333333333333
+          ],
+          "radius": 8.707106781186548,
+          "effectiveCells": 16.994409058330238
+        },
+        "evaluated": 7701,
+        "evidence": [
+          {
+            "left": "gap-c",
+            "right": "slope-n",
+            "observed": -166.9980850393685,
+            "expected": -166.9953693136567,
+            "error": -0.002715725711794903,
+            "weight": 0.5230999472903441
+          },
+          {
+            "left": "gap-c",
+            "right": "slope-s",
+            "observed": -166.99805292013423,
+            "expected": -166.9953693136567,
+            "error": -0.0026836064775181967,
+            "weight": 0.5229024033099794
+          },
+          {
+            "left": "slope-n",
+            "right": "slope-s",
+            "observed": -0.00034449824461451093,
+            "expected": 0,
+            "error": -0.00034449824461451093,
+            "weight": 0.528137569816696
+          }
+        ],
+        "status": "ambiguous",
+        "reason": "不同片区存在相近的残差"
+      },
+      "delays": [
+        {
+          "left": "gap-c",
+          "right": "slope-n",
+          "maximumLag": 286,
+          "window": {
+            "start": 2880,
+            "length": 1152
+          },
+          "primary": {
+            "lag": -166.9980850393685,
+            "coverage": 1,
+            "score": 0.9999771061706092
+          },
+          "alternatives": [
+            {
+              "lag": -160.92295105432473,
+              "coverage": 1,
+              "score": 0.7947952648004416
+            },
+            {
+              "lag": -173.07462965156503,
+              "coverage": 1,
+              "score": 0.7766500668972242
+            },
+            {
+              "lag": -154.77151655072353,
+              "coverage": 1,
+              "score": 0.38106902378325846
+            }
+          ],
+          "ambiguity": 0.7948134611242181,
+          "weight": 0.5230999472903441,
+          "status": "measured"
+        },
+        {
+          "left": "gap-c",
+          "right": "slope-s",
+          "maximumLag": 171,
+          "window": {
+            "start": 2902,
+            "length": 1108
+          },
+          "primary": {
+            "lag": -166.99805292013423,
+            "coverage": 1,
+            "score": 0.9999770478332883
+          },
+          "alternatives": [
+            {
+              "lag": -160.9228307545256,
+              "coverage": 1,
+              "score": 0.7951244075388482
+            },
+            {
+              "lag": -154.77022069545595,
+              "coverage": 1,
+              "score": 0.38208975018665237
+            },
+            {
+              "lag": -148.21071504588372,
+              "coverage": 1,
+              "score": 0.10645971665974463
+            }
+          ],
+          "ambiguity": 0.7951426577856893,
+          "weight": 0.5229024033099794,
+          "status": "measured"
+        },
+        {
+          "left": "slope-n",
+          "right": "slope-s",
+          "maximumLag": 188,
+          "window": {
+            "start": 2885,
+            "length": 950
+          },
+          "primary": {
+            "lag": -0.00034449824461451093,
+            "coverage": 1,
+            "score": 0.9999823770886377
+          },
+          "alternatives": [
+            {
+              "lag": -6.078585885500459,
+              "coverage": 1,
+              "score": 0.7864080121199029
+            },
+            {
+              "lag": 6.079459394600331,
+              "coverage": 1,
+              "score": 0.7850832749824659
+            },
+            {
+              "lag": 12.23743424087043,
+              "coverage": 1,
+              "score": 0.3715581668512345
+            }
+          ],
+          "ambiguity": 0.7864218711628317,
+          "weight": 0.528137569816696,
+          "status": "measured"
+        }
+      ],
+      "loops": [
+        {
+          "vertices": [
+            "gap-c",
+            "slope-n",
+            "slope-s"
+          ],
+          "residual": -0.0003766174788779608,
+          "combinedWeight": 0.5229024033099794
+        }
+      ]
+    }
+  ],
+  "episodes": [
+    {
+      "id": "episode-call-direct-d-2304",
+      "start": 2304,
+      "end": 3776,
+      "state": "needs-review",
+      "events": [
+        "call-direct-d-2304",
+        "call-slope-n-3136"
+      ],
+      "stations": [
+        "direct-d",
+        "gap-c",
+        "slope-n",
+        "slope-s"
+      ],
+      "center": {
+        "x": 8,
+        "y": 24
+      },
+      "radius": 1.7071067811865475,
+      "openEvents": 1
+    }
+  ]
+}

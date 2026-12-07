@@ -1,0 +1,1706 @@
+{
+  "capture": "forest-study",
+  "source": "a9091ca8597042acbaffbc41edee677c630f1b044eaa600f9b6a654072b7c308",
+  "rate": 4000,
+  "speed": 343,
+  "clues": null,
+  "scopeEvent": null,
+  "events": [
+    {
+      "eventId": "call-pine-576",
+      "groupStart": 576,
+      "groupEnd": 1408,
+      "belowQuorum": false,
+      "stations": [
+        {
+          "station": "brook",
+          "detectionId": "brook-704",
+          "segment": {
+            "start": 704,
+            "end": 1408
+          },
+          "peakTime": 1088,
+          "peakEnergy": 0.03562710494371935,
+          "coverage": 1,
+          "adoptedTime": 1088,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "fern",
+          "detectionId": "fern-640",
+          "segment": {
+            "start": 640,
+            "end": 1280
+          },
+          "peakTime": 1024,
+          "peakEnergy": 0.03649434955897297,
+          "coverage": 1,
+          "adoptedTime": 1024,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "pine",
+          "detectionId": "pine-576",
+          "segment": {
+            "start": 576,
+            "end": 1280
+          },
+          "peakTime": 960,
+          "peakEnergy": 0.035970739711688654,
+          "coverage": 1,
+          "adoptedTime": 960,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "ridge",
+          "detectionId": "ridge-704",
+          "segment": {
+            "start": 704,
+            "end": 1344
+          },
+          "peakTime": 1088,
+          "peakEnergy": 0.03659172599556137,
+          "coverage": 1,
+          "adoptedTime": 1088,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "brook/fern",
+          "left": "brook",
+          "right": "fern",
+          "status": "measured",
+          "window": {
+            "start": 384,
+            "length": 1280
+          },
+          "maximumLag": 328,
+          "peaks": [
+            {
+              "lag": -94.0004245699431,
+              "score": 0.9999616184382801,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -90.37576802556671,
+              "score": 0.23266062177535482,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -97.62161677970437,
+              "score": 0.2309684834594273,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -94.0004245699431,
+          "ambiguity": 0.2326695519961251,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "brook/pine",
+          "left": "brook",
+          "right": "pine",
+          "status": "measured",
+          "window": {
+            "start": 384,
+            "length": 1280
+          },
+          "maximumLag": 447,
+          "peaks": [
+            {
+              "lag": -133.00049881731204,
+              "score": 0.9999624107573469,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -129.40467238861578,
+              "score": 0.23170368878196781,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -136.59148810077423,
+              "score": 0.22982373919303148,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -133.00049881731204,
+          "ambiguity": 0.23171239867554735,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "brook/ridge",
+          "left": "brook",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 448,
+            "length": 1216
+          },
+          "maximumLag": 305,
+          "peaks": [
+            {
+              "lag": -26.000233057333343,
+              "score": 0.9999607712728642,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -22.371821153863298,
+              "score": 0.2327731725746462,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -29.627597142389057,
+              "score": 0.23262136375897133,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -26.000233057333343,
+          "ambiguity": 0.23278230432814473,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "fern/pine",
+          "left": "fern",
+          "right": "pine",
+          "status": "measured",
+          "window": {
+            "start": 320,
+            "length": 1216
+          },
+          "maximumLag": 305,
+          "peaks": [
+            {
+              "lag": -39.00001604026631,
+              "score": 0.9999609525525583,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -35.32876248100871,
+              "score": 0.23505069739301854,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -42.670372590581614,
+              "score": 0.2349115353993931,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -39.00001604026631,
+          "ambiguity": 0.23505987588116764,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "fern/ridge",
+          "left": "fern",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 384,
+            "length": 1216
+          },
+          "maximumLag": 447,
+          "peaks": [
+            {
+              "lag": 68.00026925561279,
+              "score": 0.9999621401873313,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": 64.3434224892132,
+              "score": 0.2349524126780305,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 71.65410535513792,
+              "score": 0.23335751081935324,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": 68.00026925561279,
+          "ambiguity": 0.23496130826914596,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "pine/ridge",
+          "left": "pine",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 320,
+            "length": 1280
+          },
+          "maximumLag": 328,
+          "peaks": [
+            {
+              "lag": 107.00031757256679,
+              "score": 0.9999622081015306,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": 103.3300608806244,
+              "score": 0.23475899029171862,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 110.66640270521728,
+              "score": 0.2332874040705098,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": 107.00031757256679,
+          "ambiguity": 0.23476786261494645,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        }
+      ],
+      "evidenceGaps": [],
+      "interpretations": [
+        {
+          "id": "call-pine-576:primary",
+          "title": "每对设备最高分相关峰的默认直达解释",
+          "model": "direct",
+          "eventId": "call-pine-576",
+          "adoption": [
+            {
+              "pair": "brook/fern",
+              "lag": -94.0004245699431,
+              "score": 0.9999616184382801,
+              "choice": "primary"
+            },
+            {
+              "pair": "brook/pine",
+              "lag": -133.00049881731204,
+              "score": 0.9999624107573469,
+              "choice": "primary"
+            },
+            {
+              "pair": "brook/ridge",
+              "lag": -26.000233057333343,
+              "score": 0.9999607712728642,
+              "choice": "primary"
+            },
+            {
+              "pair": "fern/pine",
+              "lag": -39.00001604026631,
+              "score": 0.9999609525525583,
+              "choice": "primary"
+            },
+            {
+              "pair": "fern/ridge",
+              "lag": 68.00026925561279,
+              "score": 0.9999621401873313,
+              "choice": "primary"
+            },
+            {
+              "pair": "pine/ridge",
+              "lag": 107.00031757256679,
+              "score": 0.9999622081015306,
+              "choice": "primary"
+            }
+          ],
+          "position": {
+            "usedPairs": 6,
+            "rejectedPairs": 0,
+            "geometry": 0.9945280540439106,
+            "best": {
+              "x": 8,
+              "y": 11,
+              "loss": 0.1367835378233322,
+              "rms": 0.5230363999251528,
+              "maximum": 0.7059639285436674,
+              "mass": 1
+            },
+            "alternatives": [],
+            "confidence": {
+              "center": {
+                "x": 8,
+                "y": 11
+              },
+              "covariance": [
+                0.08333333333333333,
+                0,
+                0.08333333333333333
+              ],
+              "radius": 0.7071067811865475,
+              "effectiveCells": 1
+            },
+            "evaluated": 783,
+            "evidence": [
+              {
+                "left": "brook",
+                "right": "fern",
+                "observed": -94.0004245699431,
+                "expected": -93.29446064139941,
+                "error": -0.7059639285436958,
+                "weight": 0.8603652453730672
+              },
+              {
+                "left": "brook",
+                "right": "pine",
+                "observed": -133.00049881731204,
+                "expected": -132.92745762407645,
+                "error": -0.07304119323558211,
+                "weight": 0.8609401974881663
+              },
+              {
+                "left": "brook",
+                "right": "ridge",
+                "observed": -26.000233057333343,
+                "expected": -25.359481970534652,
+                "error": -0.6407510867986907,
+                "weight": 0.8602968677280765
+              },
+              {
+                "left": "fern",
+                "right": "pine",
+                "observed": -39.00001604026631,
+                "expected": -39.632996982677035,
+                "error": 0.6329809424107253,
+                "weight": 0.8589305341167472
+              },
+              {
+                "left": "fern",
+                "right": "ridge",
+                "observed": 68.00026925561279,
+                "expected": 67.93497867086477,
+                "error": 0.06529058474802696,
+                "weight": 0.858990692580513
+              },
+              {
+                "left": "pine",
+                "right": "ridge",
+                "observed": 107.00031757256679,
+                "expected": 107.5679756535418,
+                "error": -0.5676580809750078,
+                "weight": 0.8591068139264993
+              }
+            ],
+            "status": "located",
+            "reason": "成对时差及可辨性满足复核要求"
+          },
+          "zoneLinks": [],
+          "reachable": null,
+          "role": "naive-primary",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "eventId": "call-brook-3456",
+      "groupStart": 3456,
+      "groupEnd": 4288,
+      "belowQuorum": false,
+      "stations": [
+        {
+          "station": "brook",
+          "detectionId": "brook-3456",
+          "segment": {
+            "start": 3456,
+            "end": 4096
+          },
+          "peakTime": 3840,
+          "peakEnergy": 0.03655094971827469,
+          "coverage": 1,
+          "adoptedTime": 3840,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "fern",
+          "detectionId": "fern-3584",
+          "segment": {
+            "start": 3584,
+            "end": 4224
+          },
+          "peakTime": 3968,
+          "peakEnergy": 0.036255903732658655,
+          "coverage": 1,
+          "adoptedTime": 3968,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "pine",
+          "detectionId": "pine-3648",
+          "segment": {
+            "start": 3648,
+            "end": 4288
+          },
+          "peakTime": 4032,
+          "peakEnergy": 0.03639942700925462,
+          "coverage": 1,
+          "adoptedTime": 4032,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "ridge",
+          "detectionId": "ridge-3584",
+          "segment": {
+            "start": 3584,
+            "end": 4224
+          },
+          "peakTime": 3968,
+          "peakEnergy": 0.035825963815848905,
+          "coverage": 1,
+          "adoptedTime": 3968,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "brook/fern",
+          "left": "brook",
+          "right": "fern",
+          "status": "measured",
+          "window": {
+            "start": 3200,
+            "length": 1280
+          },
+          "maximumLag": 328,
+          "peaks": [
+            {
+              "lag": 138.0005532198601,
+              "score": 0.9999636534223075,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": 134.3480968587197,
+              "score": 0.22860907706170475,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 141.64577631236773,
+              "score": 0.2262295313007391,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": 138.0005532198601,
+          "ambiguity": 0.22861738652130578,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "brook/pine",
+          "left": "brook",
+          "right": "pine",
+          "status": "measured",
+          "window": {
+            "start": 3264,
+            "length": 1280
+          },
+          "maximumLag": 447,
+          "peaks": [
+            {
+              "lag": 199.00106087818057,
+              "score": 0.999965233563574,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": 195.39495093371048,
+              "score": 0.2263861892809304,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 202.59744880927641,
+              "score": 0.22452539064607444,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": 199.00106087818057,
+          "ambiguity": 0.2263940601956314,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "brook/ridge",
+          "left": "brook",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 3200,
+            "length": 1280
+          },
+          "maximumLag": 305,
+          "peaks": [
+            {
+              "lag": 101.00036705430932,
+              "score": 0.9999625408772451,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": 97.37602324994239,
+              "score": 0.22657797960491935,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 104.61745308652979,
+              "score": 0.22529907432068658,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": 101.00036705430932,
+          "ambiguity": 0.22658646733521384,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "fern/pine",
+          "left": "fern",
+          "right": "pine",
+          "status": "measured",
+          "window": {
+            "start": 3328,
+            "length": 1216
+          },
+          "maximumLag": 305,
+          "peaks": [
+            {
+              "lag": 61.00051265027545,
+              "score": 0.9999614167178464,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": 64.65753979914908,
+              "score": 0.22877703214651796,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 57.34110773783434,
+              "score": 0.22820520905234135,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": 61.00051265027545,
+          "ambiguity": 0.2287858594558861,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "fern/ridge",
+          "left": "fern",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 3328,
+            "length": 1152
+          },
+          "maximumLag": 447,
+          "peaks": [
+            {
+              "lag": -37.00027610108072,
+              "score": 0.9999627435555061,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -33.361392238859516,
+              "score": 0.22957138782020695,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -40.638037588239996,
+              "score": 0.22834282022717461,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -37.00027610108072,
+          "ambiguity": 0.2295799411525414,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "pine/ridge",
+          "left": "pine",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 3328,
+            "length": 1216
+          },
+          "maximumLag": 328,
+          "peaks": [
+            {
+              "lag": -98.0007106478368,
+              "score": 0.9999634140614386,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -94.36829156512131,
+              "score": 0.2277618787439981,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -101.6305365646976,
+              "score": 0.22710546176702226,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -98.0007106478368,
+          "ambiguity": 0.2277702119309779,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        }
+      ],
+      "evidenceGaps": [],
+      "interpretations": [
+        {
+          "id": "call-brook-3456:primary",
+          "title": "每对设备最高分相关峰的默认直达解释",
+          "model": "direct",
+          "eventId": "call-brook-3456",
+          "adoption": [
+            {
+              "pair": "brook/fern",
+              "lag": 138.0005532198601,
+              "score": 0.9999636534223075,
+              "choice": "primary"
+            },
+            {
+              "pair": "brook/pine",
+              "lag": 199.00106087818057,
+              "score": 0.999965233563574,
+              "choice": "primary"
+            },
+            {
+              "pair": "brook/ridge",
+              "lag": 101.00036705430932,
+              "score": 0.9999625408772451,
+              "choice": "primary"
+            },
+            {
+              "pair": "fern/pine",
+              "lag": 61.00051265027545,
+              "score": 0.9999614167178464,
+              "choice": "primary"
+            },
+            {
+              "pair": "fern/ridge",
+              "lag": -37.00027610108072,
+              "score": 0.9999627435555061,
+              "choice": "primary"
+            },
+            {
+              "pair": "pine/ridge",
+              "lag": -98.0007106478368,
+              "score": 0.9999634140614386,
+              "choice": "primary"
+            }
+          ],
+          "position": {
+            "usedPairs": 6,
+            "rejectedPairs": 0,
+            "geometry": 0.9945280540439106,
+            "best": {
+              "x": 21,
+              "y": 18,
+              "loss": 0.08378709930146054,
+              "rms": 0.4093582765780131,
+              "maximum": 0.6779648046800446,
+              "mass": 1
+            },
+            "alternatives": [],
+            "confidence": {
+              "center": {
+                "x": 21,
+                "y": 18
+              },
+              "covariance": [
+                0.08333333333333333,
+                0,
+                0.08333333333333333
+              ],
+              "radius": 0.7071067811865475,
+              "effectiveCells": 1
+            },
+            "evaluated": 783,
+            "evidence": [
+              {
+                "left": "brook",
+                "right": "fern",
+                "observed": 138.0005532198601,
+                "expected": 138.09981622751692,
+                "error": -0.09926300765681617,
+                "weight": 0.8627982071852848
+              },
+              {
+                "left": "brook",
+                "right": "pine",
+                "observed": 199.00106087818057,
+                "expected": 198.58294529614005,
+                "error": 0.4181155820405138,
+                "weight": 0.8641335199950158
+              },
+              {
+                "left": "brook",
+                "right": "ridge",
+                "observed": 101.00036705430932,
+                "expected": 101.26019945298327,
+                "error": -0.25983239867395014,
+                "weight": 0.8640157531142936
+              },
+              {
+                "left": "fern",
+                "right": "pine",
+                "observed": 61.00051265027545,
+                "expected": 60.48312906862313,
+                "error": 0.5173835816523251,
+                "weight": 0.8626951974299356
+              },
+              {
+                "left": "fern",
+                "right": "ridge",
+                "observed": -37.00027610108072,
+                "expected": -36.83961677453365,
+                "error": -0.16065932654706927,
+                "weight": 0.8622199108633819
+              },
+              {
+                "left": "pine",
+                "right": "ridge",
+                "observed": -98.0007106478368,
+                "expected": -97.32274584315678,
+                "error": -0.6779648046800162,
+                "weight": 0.8633062868150398
+              }
+            ],
+            "status": "located",
+            "reason": "成对时差及可辨性满足复核要求"
+          },
+          "zoneLinks": [],
+          "reachable": null,
+          "role": "naive-primary",
+          "notes": []
+        }
+      ]
+    },
+    {
+      "eventId": "call-pine-6336",
+      "groupStart": 6336,
+      "groupEnd": 7168,
+      "belowQuorum": false,
+      "stations": [
+        {
+          "station": "brook",
+          "detectionId": "brook-6464",
+          "segment": {
+            "start": 6464,
+            "end": 7168
+          },
+          "peakTime": 6848,
+          "peakEnergy": 0.03581046859036592,
+          "coverage": 1,
+          "adoptedTime": 6848,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "fern",
+          "detectionId": "fern-6464",
+          "segment": {
+            "start": 6464,
+            "end": 7104
+          },
+          "peakTime": 6848,
+          "peakEnergy": 0.036502953640075074,
+          "coverage": 1,
+          "adoptedTime": 6848,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "pine",
+          "detectionId": "pine-6336",
+          "segment": {
+            "start": 6336,
+            "end": 6976
+          },
+          "peakTime": 6720,
+          "peakEnergy": 0.036486034634520235,
+          "coverage": 1,
+          "adoptedTime": 6720,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        },
+        {
+          "station": "ridge",
+          "detectionId": "ridge-6400",
+          "segment": {
+            "start": 6400,
+            "end": 7040
+          },
+          "peakTime": 6784,
+          "peakEnergy": 0.03622027750356455,
+          "coverage": 1,
+          "adoptedTime": 6784,
+          "timeStatus": "used",
+          "reason": null,
+          "gaps": []
+        }
+      ],
+      "pairs": [
+        {
+          "pair": "brook/fern",
+          "left": "brook",
+          "right": "fern",
+          "status": "measured",
+          "window": {
+            "start": 6208,
+            "length": 1216
+          },
+          "maximumLag": 328,
+          "peaks": [
+            {
+              "lag": -26.999922189816367,
+              "score": 0.9999656695798076,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -23.392091207791896,
+              "score": 0.22882354593168205,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -30.607198901791325,
+              "score": 0.22882232371258907,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -26.999922189816367,
+          "ambiguity": 0.2288314018098594,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "brook/pine",
+          "left": "brook",
+          "right": "pine",
+          "status": "measured",
+          "window": {
+            "start": 6144,
+            "length": 1280
+          },
+          "maximumLag": 447,
+          "peaks": [
+            {
+              "lag": -143.00060732178144,
+              "score": 0.9999649332070373,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -139.43270257377137,
+              "score": 0.22668818660458628,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -146.56238966543955,
+              "score": 0.22556551488813129,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -143.00060732178144,
+          "ambiguity": 0.22669613611105674,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "brook/ridge",
+          "left": "brook",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 6144,
+            "length": 1280
+          },
+          "maximumLag": 305,
+          "peaks": [
+            {
+              "lag": -100.00028214098074,
+              "score": 0.999961473776402,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -96.39891983001107,
+              "score": 0.22826248790775583,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -103.59569097928821,
+              "score": 0.22649752389263128,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -100.00028214098074,
+          "ambiguity": 0.2282712823382202,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "fern/pine",
+          "left": "fern",
+          "right": "pine",
+          "status": "measured",
+          "window": {
+            "start": 6080,
+            "length": 1280
+          },
+          "maximumLag": 305,
+          "peaks": [
+            {
+              "lag": -116.00061416600442,
+              "score": 0.9999644985546869,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -112.35596476373341,
+              "score": 0.23026254742639035,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -119.64048626615283,
+              "score": 0.2292202629983801,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -116.00061416600442,
+          "ambiguity": 0.23027072236984777,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "fern/ridge",
+          "left": "fern",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 6144,
+            "length": 1216
+          },
+          "maximumLag": 447,
+          "peaks": [
+            {
+              "lag": -73.00047319484523,
+              "score": 0.9999644376584768,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": -69.36683350087722,
+              "score": 0.23090692605770052,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": -76.62812562659467,
+              "score": 0.2291500673407172,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": -73.00047319484523,
+          "ambiguity": 0.23091513794069884,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        },
+        {
+          "pair": "pine/ridge",
+          "left": "pine",
+          "right": "ridge",
+          "status": "measured",
+          "window": {
+            "start": 6080,
+            "length": 1216
+          },
+          "maximumLag": 328,
+          "peaks": [
+            {
+              "lag": 43.000313794985416,
+              "score": 0.9999632158517806,
+              "coverage": 1,
+              "rank": "primary",
+              "index": 0
+            },
+            {
+              "lag": 46.6389108538977,
+              "score": 0.2302844942958286,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 1
+            },
+            {
+              "lag": 39.36124633500951,
+              "score": 0.22965154547807035,
+              "coverage": 1,
+              "rank": "alternative",
+              "index": 2
+            }
+          ],
+          "adoptedLag": 43.000313794985416,
+          "ambiguity": 0.2302929654264027,
+          "disputed": false,
+          "disputeReason": null,
+          "reviewMeasured": false
+        }
+      ],
+      "evidenceGaps": [],
+      "interpretations": [
+        {
+          "id": "call-pine-6336:primary",
+          "title": "每对设备最高分相关峰的默认直达解释",
+          "model": "direct",
+          "eventId": "call-pine-6336",
+          "adoption": [
+            {
+              "pair": "brook/fern",
+              "lag": -26.999922189816367,
+              "score": 0.9999656695798076,
+              "choice": "primary"
+            },
+            {
+              "pair": "brook/pine",
+              "lag": -143.00060732178144,
+              "score": 0.9999649332070373,
+              "choice": "primary"
+            },
+            {
+              "pair": "brook/ridge",
+              "lag": -100.00028214098074,
+              "score": 0.999961473776402,
+              "choice": "primary"
+            },
+            {
+              "pair": "fern/pine",
+              "lag": -116.00061416600442,
+              "score": 0.9999644985546869,
+              "choice": "primary"
+            },
+            {
+              "pair": "fern/ridge",
+              "lag": -73.00047319484523,
+              "score": 0.9999644376584768,
+              "choice": "primary"
+            },
+            {
+              "pair": "pine/ridge",
+              "lag": 43.000313794985416,
+              "score": 0.9999632158517806,
+              "choice": "primary"
+            }
+          ],
+          "position": {
+            "usedPairs": 6,
+            "rejectedPairs": 0,
+            "geometry": 0.9945280540439106,
+            "best": {
+              "x": 12,
+              "y": 6,
+              "loss": 0.11383263654804178,
+              "rms": 0.4771428225343891,
+              "maximum": 0.7721631849574635,
+              "mass": 1
+            },
+            "alternatives": [],
+            "confidence": {
+              "center": {
+                "x": 12,
+                "y": 6
+              },
+              "covariance": [
+                0.08333333333333333,
+                0,
+                0.08333333333333333
+              ],
+              "radius": 0.7071067811865475,
+              "effectiveCells": 1
+            },
+            "evaluated": 783,
+            "evidence": [
+              {
+                "left": "brook",
+                "right": "fern",
+                "observed": -26.999922189816367,
+                "expected": -26.69025504781568,
+                "error": -0.3096671420006878,
+                "weight": 0.8626715420207984
+              },
+              {
+                "left": "brook",
+                "right": "pine",
+                "observed": -143.00060732178144,
+                "expected": -142.22844413682395,
+                "error": -0.7721631849574919,
+                "weight": 0.8639520212442855
+              },
+              {
+                "left": "brook",
+                "right": "ridge",
+                "observed": -100.00028214098074,
+                "expected": -99.41095579121088,
+                "error": -0.5893263497698626,
+                "weight": 0.8630039810317486
+              },
+              {
+                "left": "fern",
+                "right": "pine",
+                "observed": -116.00061416600442,
+                "expected": -115.53818908900828,
+                "error": -0.46242507699614066,
+                "weight": 0.8618069700988527
+              },
+              {
+                "left": "fern",
+                "right": "ridge",
+                "observed": -73.00047319484523,
+                "expected": -72.7207007433952,
+                "error": -0.2797724514500288,
+                "weight": 0.8614202820238565
+              },
+              {
+                "left": "pine",
+                "right": "ridge",
+                "observed": 43.000313794985416,
+                "expected": 42.81748834561308,
+                "error": 0.1828254493723378,
+                "weight": 0.8617925192742835
+              }
+            ],
+            "status": "located",
+            "reason": "成对时差及可辨性满足复核要求"
+          },
+          "zoneLinks": [],
+          "reachable": null,
+          "role": "naive-primary",
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "region-01",
+      "label": "每对设备最高分相关峰的默认直达解释",
+      "eventId": "call-pine-576",
+      "model": "direct",
+      "x": 8,
+      "y": 11,
+      "status": "located",
+      "rms": 0.5230363999251528,
+      "reachable": null,
+      "zones": [],
+      "evidenceRole": "naive-primary",
+      "supportingPairs": [
+        "brook/fern",
+        "brook/pine",
+        "brook/ridge",
+        "fern/pine",
+        "fern/ridge",
+        "pine/ridge"
+      ],
+      "stationTimes": [
+        {
+          "station": "brook",
+          "time": 1088
+        },
+        {
+          "station": "fern",
+          "time": 1024
+        },
+        {
+          "station": "pine",
+          "time": 960
+        },
+        {
+          "station": "ridge",
+          "time": 1088
+        }
+      ],
+      "disputedPairs": [],
+      "gaps": []
+    },
+    {
+      "id": "region-02",
+      "label": "每对设备最高分相关峰的默认直达解释",
+      "eventId": "call-brook-3456",
+      "model": "direct",
+      "x": 21,
+      "y": 18,
+      "status": "located",
+      "rms": 0.4093582765780131,
+      "reachable": null,
+      "zones": [],
+      "evidenceRole": "naive-primary",
+      "supportingPairs": [
+        "brook/fern",
+        "brook/pine",
+        "brook/ridge",
+        "fern/pine",
+        "fern/ridge",
+        "pine/ridge"
+      ],
+      "stationTimes": [
+        {
+          "station": "brook",
+          "time": 3840
+        },
+        {
+          "station": "fern",
+          "time": 3968
+        },
+        {
+          "station": "pine",
+          "time": 4032
+        },
+        {
+          "station": "ridge",
+          "time": 3968
+        }
+      ],
+      "disputedPairs": [],
+      "gaps": []
+    },
+    {
+      "id": "region-03",
+      "label": "每对设备最高分相关峰的默认直达解释",
+      "eventId": "call-pine-6336",
+      "model": "direct",
+      "x": 12,
+      "y": 6,
+      "status": "located",
+      "rms": 0.4771428225343891,
+      "reachable": null,
+      "zones": [],
+      "evidenceRole": "naive-primary",
+      "supportingPairs": [
+        "brook/fern",
+        "brook/pine",
+        "brook/ridge",
+        "fern/pine",
+        "fern/ridge",
+        "pine/ridge"
+      ],
+      "stationTimes": [
+        {
+          "station": "brook",
+          "time": 6848
+        },
+        {
+          "station": "fern",
+          "time": 6848
+        },
+        {
+          "station": "pine",
+          "time": 6720
+        },
+        {
+          "station": "ridge",
+          "time": 6784
+        }
+      ],
+      "disputedPairs": [],
+      "gaps": []
+    }
+  ],
+  "disputedPairs": [
+    {
+      "pair": "brook/fern",
+      "reason": "同一设备对在不同到达簇各有主峰：事件 call-pine-576 采用 lag=-94.0（brook峰@1088，fern峰@1024，簇 576–1408）；事件 call-brook-3456 采用 lag=138.0（brook峰@3840，fern峰@3968，簇 3456–4288）；事件 call-pine-6336 采用 lag=-27.0（brook峰@6848，fern峰@6848，簇 6336–7168）。到达簇时间跨度约 6592 采样，早峰不能自动等同于直达声。",
+      "readings": [
+        {
+          "eventId": "call-pine-576",
+          "adoptedLag": -94.0004245699431,
+          "primaryScore": 0.9999616184382801,
+          "clusterStart": 576,
+          "clusterEnd": 1408,
+          "stationPeaks": {
+            "brook": 1088,
+            "fern": 1024
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-brook-3456",
+          "adoptedLag": 138.0005532198601,
+          "primaryScore": 0.9999636534223075,
+          "clusterStart": 3456,
+          "clusterEnd": 4288,
+          "stationPeaks": {
+            "brook": 3840,
+            "fern": 3968
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-pine-6336",
+          "adoptedLag": -26.999922189816367,
+          "primaryScore": 0.9999656695798076,
+          "clusterStart": 6336,
+          "clusterEnd": 7168,
+          "stationPeaks": {
+            "brook": 6848,
+            "fern": 6848
+          },
+          "pairDisputed": false
+        }
+      ]
+    },
+    {
+      "pair": "brook/pine",
+      "reason": "同一设备对在不同到达簇各有主峰：事件 call-pine-576 采用 lag=-133.0（brook峰@1088，pine峰@960，簇 576–1408）；事件 call-brook-3456 采用 lag=199.0（brook峰@3840，pine峰@4032，簇 3456–4288）；事件 call-pine-6336 采用 lag=-143.0（brook峰@6848，pine峰@6720，簇 6336–7168）。到达簇时间跨度约 6592 采样，早峰不能自动等同于直达声。",
+      "readings": [
+        {
+          "eventId": "call-pine-576",
+          "adoptedLag": -133.00049881731204,
+          "primaryScore": 0.9999624107573469,
+          "clusterStart": 576,
+          "clusterEnd": 1408,
+          "stationPeaks": {
+            "brook": 1088,
+            "pine": 960
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-brook-3456",
+          "adoptedLag": 199.00106087818057,
+          "primaryScore": 0.999965233563574,
+          "clusterStart": 3456,
+          "clusterEnd": 4288,
+          "stationPeaks": {
+            "brook": 3840,
+            "pine": 4032
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-pine-6336",
+          "adoptedLag": -143.00060732178144,
+          "primaryScore": 0.9999649332070373,
+          "clusterStart": 6336,
+          "clusterEnd": 7168,
+          "stationPeaks": {
+            "brook": 6848,
+            "pine": 6720
+          },
+          "pairDisputed": false
+        }
+      ]
+    },
+    {
+      "pair": "brook/ridge",
+      "reason": "同一设备对在不同到达簇各有主峰：事件 call-pine-576 采用 lag=-26.0（brook峰@1088，ridge峰@1088，簇 576–1408）；事件 call-brook-3456 采用 lag=101.0（brook峰@3840，ridge峰@3968，簇 3456–4288）；事件 call-pine-6336 采用 lag=-100.0（brook峰@6848，ridge峰@6784，簇 6336–7168）。到达簇时间跨度约 6592 采样，早峰不能自动等同于直达声。",
+      "readings": [
+        {
+          "eventId": "call-pine-576",
+          "adoptedLag": -26.000233057333343,
+          "primaryScore": 0.9999607712728642,
+          "clusterStart": 576,
+          "clusterEnd": 1408,
+          "stationPeaks": {
+            "brook": 1088,
+            "ridge": 1088
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-brook-3456",
+          "adoptedLag": 101.00036705430932,
+          "primaryScore": 0.9999625408772451,
+          "clusterStart": 3456,
+          "clusterEnd": 4288,
+          "stationPeaks": {
+            "brook": 3840,
+            "ridge": 3968
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-pine-6336",
+          "adoptedLag": -100.00028214098074,
+          "primaryScore": 0.999961473776402,
+          "clusterStart": 6336,
+          "clusterEnd": 7168,
+          "stationPeaks": {
+            "brook": 6848,
+            "ridge": 6784
+          },
+          "pairDisputed": false
+        }
+      ]
+    },
+    {
+      "pair": "fern/pine",
+      "reason": "同一设备对在不同到达簇各有主峰：事件 call-pine-576 采用 lag=-39.0（fern峰@1024，pine峰@960，簇 576–1408）；事件 call-brook-3456 采用 lag=61.0（fern峰@3968，pine峰@4032，簇 3456–4288）；事件 call-pine-6336 采用 lag=-116.0（fern峰@6848，pine峰@6720，簇 6336–7168）。到达簇时间跨度约 6592 采样，早峰不能自动等同于直达声。",
+      "readings": [
+        {
+          "eventId": "call-pine-576",
+          "adoptedLag": -39.00001604026631,
+          "primaryScore": 0.9999609525525583,
+          "clusterStart": 576,
+          "clusterEnd": 1408,
+          "stationPeaks": {
+            "fern": 1024,
+            "pine": 960
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-brook-3456",
+          "adoptedLag": 61.00051265027545,
+          "primaryScore": 0.9999614167178464,
+          "clusterStart": 3456,
+          "clusterEnd": 4288,
+          "stationPeaks": {
+            "fern": 3968,
+            "pine": 4032
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-pine-6336",
+          "adoptedLag": -116.00061416600442,
+          "primaryScore": 0.9999644985546869,
+          "clusterStart": 6336,
+          "clusterEnd": 7168,
+          "stationPeaks": {
+            "fern": 6848,
+            "pine": 6720
+          },
+          "pairDisputed": false
+        }
+      ]
+    },
+    {
+      "pair": "fern/ridge",
+      "reason": "同一设备对在不同到达簇各有主峰：事件 call-pine-576 采用 lag=68.0（fern峰@1024，ridge峰@1088，簇 576–1408）；事件 call-brook-3456 采用 lag=-37.0（fern峰@3968，ridge峰@3968，簇 3456–4288）；事件 call-pine-6336 采用 lag=-73.0（fern峰@6848，ridge峰@6784，簇 6336–7168）。到达簇时间跨度约 6592 采样，早峰不能自动等同于直达声。",
+      "readings": [
+        {
+          "eventId": "call-pine-576",
+          "adoptedLag": 68.00026925561279,
+          "primaryScore": 0.9999621401873313,
+          "clusterStart": 576,
+          "clusterEnd": 1408,
+          "stationPeaks": {
+            "fern": 1024,
+            "ridge": 1088
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-brook-3456",
+          "adoptedLag": -37.00027610108072,
+          "primaryScore": 0.9999627435555061,
+          "clusterStart": 3456,
+          "clusterEnd": 4288,
+          "stationPeaks": {
+            "fern": 3968,
+            "ridge": 3968
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-pine-6336",
+          "adoptedLag": -73.00047319484523,
+          "primaryScore": 0.9999644376584768,
+          "clusterStart": 6336,
+          "clusterEnd": 7168,
+          "stationPeaks": {
+            "fern": 6848,
+            "ridge": 6784
+          },
+          "pairDisputed": false
+        }
+      ]
+    },
+    {
+      "pair": "pine/ridge",
+      "reason": "同一设备对在不同到达簇各有主峰：事件 call-pine-576 采用 lag=107.0（pine峰@960，ridge峰@1088，簇 576–1408）；事件 call-brook-3456 采用 lag=-98.0（pine峰@4032，ridge峰@3968，簇 3456–4288）；事件 call-pine-6336 采用 lag=43.0（pine峰@6720，ridge峰@6784，簇 6336–7168）。到达簇时间跨度约 6592 采样，早峰不能自动等同于直达声。",
+      "readings": [
+        {
+          "eventId": "call-pine-576",
+          "adoptedLag": 107.00031757256679,
+          "primaryScore": 0.9999622081015306,
+          "clusterStart": 576,
+          "clusterEnd": 1408,
+          "stationPeaks": {
+            "pine": 960,
+            "ridge": 1088
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-brook-3456",
+          "adoptedLag": -98.0007106478368,
+          "primaryScore": 0.9999634140614386,
+          "clusterStart": 3456,
+          "clusterEnd": 4288,
+          "stationPeaks": {
+            "pine": 4032,
+            "ridge": 3968
+          },
+          "pairDisputed": false
+        },
+        {
+          "eventId": "call-pine-6336",
+          "adoptedLag": 43.000313794985416,
+          "primaryScore": 0.9999632158517806,
+          "clusterStart": 6336,
+          "clusterEnd": 7168,
+          "stationPeaks": {
+            "pine": 6720,
+            "ridge": 6784
+          },
+          "pairDisputed": false
+        }
+      ]
+    }
+  ],
+  "evidenceGaps": [],
+  "verdict": "unconstrained",
+  "verdictReasons": [
+    "未提供路径线索文件：本次复核按历史采集的原方式处理，即 analyze 的每对单峰选择与网格反演；不施加可达片区或反射边界约束。",
+    "共整理 3 个候选事件；峰台账与缺口仍在本结果中可供人工核查。"
+  ],
+  "policy": [
+    "路径线索（可达片区、可能反射边界）只约束到达解释的可行范围，不生成、不修改任何实测时差或各站时间。",
+    "一对设备最早的峰不一定是两站直达声；某站早段缺测时只保留缺口与未确认原因，不能仅凭另一站听到就补出早峰。",
+    "较弱峰在具备充分独立设备证据（达到 quorum 站数与 minimumPairs 对）时，可用同一套均匀声速 TDOA 网格解释重新判断片区。",
+    "两个片区都能解释当前资料时保持 needs-review（待核）；区域外的强解保留为排查证据，不直接丢弃。"
+  ]
+}

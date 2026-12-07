@@ -15,11 +15,15 @@ import { bandDetail,detectionDetails,noiseOverview,readRange,spectrogram } from 
 import { beaconLocalization,calibrate,calibrationOptions,readBeacons } from './survey/calibration.js';
 import { compareProfiles,readLabels,review } from './survey/review.js';
 import { dropout,pairAudit } from './survey/sensitivity.js';
+import { readPathClues,cluesSummary } from './survey/paths.js';
+import { reviewPaths } from './survey/adjudicate.js';
 import { Archive } from './output/reports.js';
 import { eventCsv,readRegions,regional } from './output/tables.js';
 
 const commands={
   inspect:'--data FILE',
+  paths:'--paths FILE',
+  adjudicate:'--data FILE --profile FILE [--paths FILE] [--event ID]',
   qualify:'--data FILE --profile FILE [--share RATE]',
   'check-graph':'--data FILE --profile FILE --event ID [--leave]',
   coverage:'--data FILE [--length N --quorum N --share RATE]',
@@ -53,6 +57,7 @@ const defaults={type:'string'} as const;
 const options={
   data:defaults,profile:defaults,profiles:defaults,archive:defaults,key:defaults,other:defaults,
   event:defaults,labels:defaults,regions:defaults,beacons:defaults,reference:defaults,
+  paths:defaults,
   station:defaults,peer:defaults,start:defaults,end:defaults,length:defaults,bands:defaults,limit:defaults,
   quorum:defaults,share:defaults,low:defaults,high:defaults,x:defaults,y:defaults,depth:defaults,leave:{type:'boolean'},full:{type:'boolean'},help:{type:'boolean'},
 } as const;
@@ -106,6 +111,7 @@ export function main(args:string[]) {
   if(command==='contrast') return contrast(archive().get(name()).content,archive().get(required('other')).content);
   if(command==='regions') return regional(archive().get(name()).content,readRegions(jsonFile(required('regions'))));
   if(command==='csv') return eventCsv(archive().get(name()).content);
+  if(command==='paths') return cluesSummary(readPathClues(jsonFile(required('paths'))));
   const input=readCapture(jsonFile(required('data')));
   const timeline=new Timeline(input);
   if(command==='inspect') {
@@ -157,6 +163,11 @@ export function main(args:string[]) {
   }
   const analysis=evaluate(timeline,profile);
   if(command==='analyze') return parsed.values.full ? analysis:summary(analysis);
+  if(command==='adjudicate') {
+    const cluesRaw=val('paths');
+    const clues=cluesRaw ? readPathClues(jsonFile(cluesRaw)) : null;
+    return reviewPaths(timeline,analysis,clues,{eventId:val('event')});
+  }
   if(command==='save') return {entry:archive().put(name(),analysis),summary:summary(analysis)};
   if(command==='review') return review(analysis,labels());
   if(command==='qualify') return qualification(timeline,analysis,num('share',.7));

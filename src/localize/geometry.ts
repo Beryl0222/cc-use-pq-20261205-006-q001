@@ -1,5 +1,9 @@
 import { distance, type Point, type Profile, type SearchArea, type Station } from '../capture/schema.js';
 import type { Delay } from '../signal/delay.js';
+import { reflectedDistance, type Segment } from './pathmodel.js';
+
+/** 到达解释模型：默认均匀声速直线传播；reflected 表示时差由某条线索边界的反射路径产生。 */
+export type PathModel = { kind: 'direct' } | { kind: 'reflected'; segment: Segment };
 
 export interface Vote {
   edge:Delay;
@@ -140,7 +144,7 @@ export class Search {
     this.transfers=this.points.map(p=>Float64Array.from(stations,s=>distance(p,s)*factor));
   }
 
-  solve(edges:Delay[]):Position {
+  solve(edges: Delay[], model: PathModel = {kind:'direct'}): Position {
     const {votes,geometry}=supportingVotes(edges,this.stations);
     const metadata={usedPairs:votes.length,rejectedPairs:edges.length-votes.length,geometry};
     const empty={...metadata,best:null,alternatives:[],confidence:null,evaluated:0,evidence:[]};
@@ -151,15 +155,26 @@ export class Search {
       return {...empty,status:'poor-geometry',reason:'有效设备布局无法分辨平面位置'};
     }
     const cutoff=this.profile.maximumResidual;
-    const trials=this.points.map((p,i)=>trial({x:p.x,y:p.y},this.transfers[i],votes,cutoff));
+    const factor=this.rate/this.profile.speed;
+    const transfers=model.kind==='direct'
+      ? this.transfers
+      : this.points.map(p=>Float64Array.from(this.stations,
+        station=>reflectedDistance(p,station,model.segment)*factor));
+    const trials=this.points.map((p,i)=>trial({x:p.x,y:p.y},transfers[i],votes,cutoff));
     const options=trials.filter((_,i)=>this.points[i].allowed).sort(trialOrder);
     const outcome={...empty,evaluated:trials.length};
     const best=options[0];
     if(!best) return {...outcome,status:'excluded',reason:'搜索区全部在禁用范围'};
     const dominant=trials.reduce((a,b)=>trialOrder(a,b)<=0?a:b);
-    const factor=this.rate/this.profile.speed;
+    const expectedFor=(point:Point,vote:Vote):number=>{
+      if(model.kind==='direct') {
+        return (distance(point,vote.right)-distance(point,vote.left))*factor;
+      }
+      return (reflectedDistance(point,vote.right,model.segment)
+        -reflectedDistance(point,vote.left,model.segment))*factor;
+    };
     const evidence=votes.map(v=>{
-      const expected=(distance(best,v.right)-distance(best,v.left))*factor;
+      const expected=expectedFor(best,v);
       return {left:v.left.id,right:v.right.id,observed:v.edge.primary!.lag,expected,
         error:v.edge.primary!.lag-expected,weight:v.edge.weight};
     });
